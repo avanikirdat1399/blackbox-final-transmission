@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /recovered/
+
+# AX-17 recovery archive
+# Automated indexing disabled

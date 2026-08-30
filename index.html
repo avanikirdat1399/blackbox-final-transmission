@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AX-17 Flight Recovery System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- Background elements -->
+    <div class="background-grid"></div>
+    <div class="scanline"></div>
+
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="brand">
+            <div class="brand-icon">▲</div>
+
+            <div>
+                <h2>AEROLINK</h2>
+                <span>FLIGHT SYSTEMS</span>
+            </div>
+        </div>
+
+
+        <div class="nav-status">
+
+            <div class="connection-status">
+                <span class="status-dot"></span>
+                SECURE CONNECTION
+            </div>
+
+            <div class="system-id">
+                TERMINAL: REC-AX17
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- Main Dashboard -->
+    <main class="dashboard">
+
+
+        <!-- Header -->
+        <section class="dashboard-header">
+
+            <div>
+
+                <p class="eyebrow">
+                    FLIGHT RECOVERY DIVISION / INCIDENT REPORT
+                </p>
+
+                <h1>
+                    AX-17 <span>FLIGHT RECORDER</span>
+                </h1>
+
+                <p class="subtitle">
+                    Autonomous Flight Telemetry Recovery Interface
+                </p>
+
+            </div>
+
+
+            <div class="flight-status">
+
+                <span class="status-label">
+                    FLIGHT STATUS
+                </span>
+
+                <span class="status-value">
+                    TERMINATED
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Main Information Grid -->
+        <section class="info-grid">
+
+
+            <!-- Flight Overview -->
+            <div class="panel overview-panel">
+
+                <div class="panel-header">
+                    <span>FLIGHT OVERVIEW</span>
+                    <span class="panel-code">AX17-REC</span>
+                </div>
+
+
+                <div class="data-row">
+                    <span>MISSION TYPE</span>
+                    <strong>Autonomous Survey</strong>
+                </div>
+
+                <div class="data-row">
+                    <span>LAUNCH TIME</span>
+                    <strong>03:12:04 UTC</strong>
+                </div>
+
+                <div class="data-row">
+                    <span>LAST SIGNAL</span>
+                    <strong>03:42:17 UTC</strong>
+                </div>
+
+                <div class="data-row">
+                    <span>MAX ALTITUDE</span>
+                    <strong>2,410 m</strong>
+                </div>
+
+                <div class="data-row">
+                    <span>RECOVERY STATUS</span>
+                    <strong class="warning-text">
+                        PARTIALLY RECOVERED
+                    </strong>
+                </div>
+
+            </div>
+
+
+
+            <!-- System Health -->
+            <div class="panel health-panel">
+
+                <div class="panel-header">
+                    <span>SYSTEM HEALTH</span>
+                    <span class="panel-code">LIVE ANALYSIS</span>
+                </div>
+
+
+                <div class="health-item">
+
+                    <div class="health-label">
+                        <span>POWER SYSTEM</span>
+                        <span>98%</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill power"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="health-item">
+
+                    <div class="health-label">
+                        <span>FLIGHT CONTROL</span>
+                        <span>91%</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill flight"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="health-item">
+
+                    <div class="health-label">
+                        <span>NAVIGATION</span>
+                        <span class="warning-text">CORRUPTED</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill navigation"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="health-item">
+
+                    <div class="health-label">
+                        <span>COMMUNICATION</span>
+                        <span class="danger-text">LOST</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill communication"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- Flight Timeline -->
+        <section class="panel timeline-panel">
+
+            <div class="panel-header">
+
+                <span>RECOVERED EVENT LOG</span>
+
+                <span class="panel-code">
+                    LAST SYNC: 03:42:17
+                </span>
+
+            </div>
+
+
+            <div class="timeline">
+
+
+                <div class="timeline-row">
+
+                    <span class="time">03:41:42</span>
+
+                    <span class="log-type normal">
+                        INFO
+                    </span>
+
+                    <span class="log-message">
+                        Altitude stabilization confirmed.
+                    </span>
+
+                </div>
+
+
+
+                <div class="timeline-row">
+
+                    <span class="time">03:41:52</span>
+
+                    <span class="log-type normal">
+                        INFO
+                    </span>
+
+                    <span class="log-message">
+                        Survey waypoint 18 reached successfully.
+                    </span>
+
+                </div>
+
+
+
+                <div class="timeline-row">
+
+                    <span class="time">03:42:01</span>
+
+                    <span class="log-type warning">
+                        WARN
+                    </span>
+
+                    <span class="log-message">
+                        Signal instability detected.
+                    </span>
+
+                </div>
+
+
+
+                <div class="timeline-row">
+
+                    <span class="time">03:42:05</span>
+
+                    <span class="log-type warning">
+                        WARN
+                    </span>
+
+                    <span class="log-message">
+                        Navigation telemetry partially corrupted.
+                    </span>
+
+                </div>
+
+
+
+                <div class="timeline-row">
+
+                    <span class="time">03:42:09</span>
+
+                    <span class="log-type danger">
+                        ALERT
+                    </span>
+
+                    <span class="log-message">
+                        Primary communication channel unavailable.
+                    </span>
+
+                </div>
+
+
+
+                <div class="timeline-row suspicious-log">
+
+                    <span class="time">03:42:14</span>
+
+                    <span class="log-type unknown">
+                        SYS
+                    </span>
+
+                    <span class="log-message">
+                        Automated indexing protocol restrictions enabled.
+                    </span>
+
+                </div>
+
+
+
+                <div class="timeline-row suspicious-log">
+
+                    <span class="time">03:42:17</span>
+
+                    <span class="log-type danger">
+                        FINAL
+                    </span>
+
+                    <span class="log-message">
+                        Final transmission moved to auxiliary storage.
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Suspicious System Notice -->
+        <section class="system-notice">
+
+            <div class="notice-icon">
+                !
+            </div>
+
+            <div>
+
+                <h3>RECOVERY NOTICE</h3>
+
+                <p>
+                    Primary telemetry has been recovered successfully.
+                    Some auxiliary recovery locations may not appear in
+                    the standard system interface.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Investigation Section -->
+        <section class="investigation-section">
+
+            <div>
+
+                <p class="eyebrow">
+                    RECOVERY OPERATIONS
+                </p>
+
+                <h2>
+                    Recovered data requires further investigation.
+                </h2>
+
+                <p>
+                    Review the available flight information and determine
+                    what happened during the final moments of AX-17.
+                </p>
+
+            </div>
+
+
+            <button id="investigateButton">
+
+                <span>ACCESS RECOVERED DATA</span>
+
+                <span class="button-arrow">
+                    →
+                </span>
+
+            </button>
+
+        </section>
+
+
+        <!-- Hidden terminal area - will be controlled by JavaScript -->
+        <section id="terminal" class="terminal hidden">
+
+            <div class="terminal-header">
+
+                <span>RECOVERY TERMINAL</span>
+
+                <span class="terminal-status">
+                    SESSION ACTIVE
+                </span>
+
+            </div>
+
+
+            <div class="terminal-content">
+
+                <p>> Establishing connection...</p>
+
+                <p>> Accessing recovered telemetry...</p>
+
+                <p>> Primary data stream available.</p>
+
+                <p class="terminal-warning">
+                    > Warning: auxiliary recovery data not indexed.
+                </p>
+
+                <p class="terminal-warning">
+                    > Automated access restrictions detected.
+                </p>
+
+                <p>> Session ready.</p>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer>
+
+        <span>
+            AEROLINK FLIGHT SYSTEMS © 2026
+        </span>
+
+        <span>
+            AX-17 INCIDENT RECOVERY TERMINAL
+        </span>
+
+        <span>
+            AUTHORIZED PERSONNEL ONLY
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
